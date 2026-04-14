@@ -214,3 +214,24 @@ __marimo__/
 
 # Streamlit
 .streamlit/secrets.toml
+
+# Python
+__pycache__/
+*.pyc
+
+# Jupyter
+.ipynb_checkpoints/
+
+# Data
+data/raw/
+data/processed/*.csv
+
+# Outputs
+outputs/
+
+# Environment
+.env
+venv/
+
+# OS files
+.DS_Store
